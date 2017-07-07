@@ -41,6 +41,7 @@ Example: --keystore "C:/Users/USERNAME/APPDATA/ROAMING/ETHEREUM/KEYSTORE/" or --
 
 --gasprice is how much you're willing to pay for the gas price. 4 is the default and recommended value.
 
+#### TESTING
 I tested on 100MH/s with this setup.
 
 ```
