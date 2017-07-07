@@ -41,5 +41,12 @@ Example: --keystore "C:/Users/USERNAME/APPDATA/ROAMING/ETHEREUM/KEYSTORE/" or --
 
 --gasprice is how much you're willing to pay for the gas price. 4 is the default and recommended value.
 
-I tested on 100MH/s, it took 4 days to receive 0.17ETH, with a total tx fee of 0.012996376ETH
+I tested on 100MH/s with this setup.
+
+```
+smartpool.exe --keystore ./ --gateway 0x09077D92F7a71Ae3C4EAc8dC9f35cE9aa5A06F7B --share-threshold 1500 --claim-threshold 6 --spcontract 0xfc668AE14b0F7702c04b105448fE733D96C558DF --gasprice 4
+```
+it took 4 days to receive 0.174113493317013202ETH, with a tx fee of 0.00061897ETH, 0.00049939ETH, 0.00049939ETH, 0.00049914ETH, 0.00049939ETH, 0.00049961ETH, 0.00018844ETH and 0.01134893ETH for the payment. This is quite expensive if you put too low --share-treshold and/or --claim-treshold.
+
+[TEST --share-tresthold 9000 --claim-treshold 4]
 
